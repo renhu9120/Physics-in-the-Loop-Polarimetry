@@ -1,0 +1,15 @@
+{
+  "mode": "formal",
+  "iters": 8000,
+  "print_every": 200,
+  "ckpt_every": 1000,
+  "stages": [
+    "zernike_n64_std2_seed1",
+    "random_bw006_std2_seed1",
+    "zernike_n64_std2_seed2",
+    "random_bw006_std2_seed2"
+  ],
+  "python": "python",
+  "workspace": ".",
+  "created": "2026-07-17T07:44:32+0800"
+}

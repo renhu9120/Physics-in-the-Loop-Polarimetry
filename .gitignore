@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+.env
+*.key
+credentials.*
+dataset/
+figures/
+results/smoke_local/
+.idea/
+.vscode/

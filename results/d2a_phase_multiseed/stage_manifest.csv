@@ -1,0 +1,5 @@
+stage,seed,status,target_it,checkpoint_it,elapsed_seconds,timestamp,output
+zernike_n64_std2_seed1,1,complete,8000,8000,29524.782,2026-07-17T15:56:37+0800,results/d2a_phase_multiseed/zernike_n64_std2_seed1
+random_bw006_std2_seed1,1,complete,8000,8000,27835.775,2026-07-17T23:40:33+0800,results/d2a_phase_multiseed/random_bw006_std2_seed1
+zernike_n64_std2_seed2,2,complete,8000,8000,28402.313,2026-07-18T07:33:56+0800,results/d2a_phase_multiseed/zernike_n64_std2_seed2
+random_bw006_std2_seed2,2,complete,8000,8000,26855.821,2026-07-18T15:01:31+0800,results/d2a_phase_multiseed/random_bw006_std2_seed2

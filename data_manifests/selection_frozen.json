@@ -1,0 +1,23 @@
+{
+  "protocol": "uqpr-d1-fresh-v1",
+  "frozen_at": "2026-07-17T00:00:00+08:00",
+  "dataset": "jyj7913/spectro-polarimetric",
+  "metadata_file": "trichromatic/labeling_trichromatic.csv",
+  "exclusion": "SceneNum 0000-0062 (all prior train/development/stub scenes)",
+  "eligible_filter": {
+    "SceneNum": ">= 0063",
+    "Timezone": "indoor",
+    "Illumination": "white"
+  },
+  "selection_rule": "Within each Content stratum, sort ascending by SHA256('uqpr-d1-fresh-v1-20270717|' + unpadded decimal SceneNum). Take the first 8 object and first 2 scene as formal; take the next 1 object and next 1 scene as ordered replacements.",
+  "formal_ids": ["1750", "0432", "0371", "1410", "0369", "1742", "0968", "1758", "0202", "0450"],
+  "formal_by_stratum": {
+    "object": ["1750", "0432", "0371", "1410", "0369", "1742", "0968", "1758"],
+    "scene": ["0202", "0450"]
+  },
+  "ordered_replacements": [
+    {"id": "1745", "replaces_stratum": "object", "activation": "Only objective file/integrity failure of a formal object sample"},
+    {"id": "1378", "replaces_stratum": "scene", "activation": "Only objective file/integrity failure of a formal scene sample"}
+  ],
+  "anti_cherry_pick": "Selection was frozen from metadata before any fresh image content, reconstruction, or metric was inspected. Replacements must not be activated based on reconstruction quality."
+}

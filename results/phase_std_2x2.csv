@@ -1,0 +1,5 @@
+ensemble,param,phase_std_target,phase_std_measured,spectral_entropy,srmse_L4,srmse_L6,srmse_L8,source
+zernike,n=64,2.0000,2.0000,0.5993,0.1100,0.0710,0.0593,results/phase_complexity/k64/eval_final.csv
+zernike,n=64,3.1416,3.1416,0.5993,0.1603,0.0880,0.0707,results/d2c_zernike_n64_stdpi/eval_final.csv
+random,bw=0.06,2.0000,2.0000,0.5758,0.3940,0.1953,0.1487,results/d2c_random_bw006_std2/eval_final.csv
+random,bw=0.06,3.1416,3.1416,0.5758,0.8180,0.8230,0.8100,results/ensemble_dim_formal_20260617_bw006/random_bw0.06/eval_final.csv

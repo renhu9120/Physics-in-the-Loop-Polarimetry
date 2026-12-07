@@ -1,0 +1,356 @@
+{
+  "protocol": "uqpr-d1-fresh-v1",
+  "validated_at": "2026-07-17T11:55:12+0800",
+  "checks": [
+    "exact frozen IDs",
+    "metadata eligibility",
+    "SHA-256",
+    "file size",
+    "NumPy shape/dtype",
+    "full-array finite-value scan",
+    "mask size/format"
+  ],
+  "formal_count": 10,
+  "replacement_count": 2,
+  "total_files": 24,
+  "total_bytes": 2299052839,
+  "all_pass": true,
+  "records": [
+    {
+      "id": "1750",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1750.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "7982236734b8e1b4dc1afe37aa79ddb8001ae22ae3d97de68d5d11401034cee5",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1750.png",
+      "mask_bytes": 101994,
+      "mask_sha256": "873364da1441a9877bb556e0e2ded220ef730bd5db5f22cab7b701c7a77a413e",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0432",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0432.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "d70cd880c9630c5f4fe2a7297344a82bb4f6c047fc7a4e5b24f2e1736269ffc3",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0432.png",
+      "mask_bytes": 3856,
+      "mask_sha256": "aad446697668453e52c8fb9530e7405258f63833b166532976b160090bf3384c",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0371",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0371.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "7f4eea3aad7dcca97fb7d45f6aee808c5b80f503131867fb91021460e4b1f076",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0371.png",
+      "mask_bytes": 3178,
+      "mask_sha256": "be428df1d9ae4f0b1864d6e0f4a084a944f6f793298626aad2c5219ba957a101",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "1410",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1410.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "56cf6406bc65cfcd75e95a35c50972586595a30251aff79342104adeb560385d",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1410.png",
+      "mask_bytes": 71526,
+      "mask_sha256": "a0332544330183f209b548c82e3843f2cca8d41e15a28fd5efd70a6d2153e189",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0369",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0369.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "d710469bb3c3c277e9ba545cfdf147e1047030efc0c64f180daf4131670faaf9",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0369.png",
+      "mask_bytes": 3178,
+      "mask_sha256": "be428df1d9ae4f0b1864d6e0f4a084a944f6f793298626aad2c5219ba957a101",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "1742",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1742.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "29fa280519904a894506f69b33a07c59b8819ba05c65a8f64627cfd90d78bf37",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1742.png",
+      "mask_bytes": 14294,
+      "mask_sha256": "2b3721b80d58d057e7f2ec80d081d30a7e2596ea6cfb259cd67f32b9a64b25ad",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0968",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0968.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "0e989a283a86d1c57861fca9e72d4cef2e95565e5f8d8e5c21f89030d277a14c",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0968.png",
+      "mask_bytes": 75143,
+      "mask_sha256": "9d6a0783c97d096aa200692f9e25fde71179a47cefc1bc06a883b6a727f57c94",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "1758",
+      "role": "formal",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1758.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "ac5fed7b413540df4e627a5ee408293d9a0091bfb0578b2b9d0f0582ed149bb3",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1758.png",
+      "mask_bytes": 102919,
+      "mask_sha256": "1ee30c04b6b6f44edeeb756c569c9915dc62b68196cdac2e0e77729fc5aa2da0",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0202",
+      "role": "formal",
+      "content": "scene",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0202.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "1fd97d45052382a10dd4fb32768c46955cd897ea3532633c4beb34aaeea7fd12",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0202.png",
+      "mask_bytes": 125634,
+      "mask_sha256": "ef54fb1a7454306690edb453f6e57deb4384a3cab3461d16b579ada055df0bd4",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "0450",
+      "role": "formal",
+      "content": "scene",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/0450.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "924972ef01baeab834661cb78f26c8e318b4b66c89de9bf046a18f8f0ad9e44a",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/0450.png",
+      "mask_bytes": 208493,
+      "mask_sha256": "6f717f22e5836f076a24a4c3f77719f26b13786d4a7012e69c6b57ae9439f050",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "1745",
+      "role": "replacement",
+      "content": "object",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1745.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "752544e8c216d1558b98a4959f0405550eff8de5aaa88f018b99bd626e594eaa",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1745.png",
+      "mask_bytes": 97910,
+      "mask_sha256": "98144971a303f10cc451c48eeb7f18ff6e44f1dc4037cb92afb166b671bdb4bd",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    },
+    {
+      "id": "1378",
+      "role": "replacement",
+      "content": "scene",
+      "timezone": "indoor",
+      "illumination": "white",
+      "npy_path": "original/1378.npy",
+      "npy_bytes": 191520128,
+      "npy_sha256": "1269491aba561682c3dfe019b71800929f957f6e081dd91632815014f2c0f652",
+      "npy_shape": [
+        1900,
+        2100,
+        4,
+        3
+      ],
+      "npy_dtype": "float32",
+      "all_finite": true,
+      "mask_path": "mask/1378.png",
+      "mask_bytes": 3178,
+      "mask_sha256": "be428df1d9ae4f0b1864d6e0f4a084a944f6f793298626aad2c5219ba957a101",
+      "mask_size": [
+        2100,
+        1900
+      ],
+      "mask_mode": "1",
+      "mask_format": "PNG",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Core training and evaluation dependencies
+torch>=2.0
+numpy>=1.23
+pillow>=9.0
+
+# Analysis, figures, and classical baselines
+scipy>=1.9
+matplotlib>=3.5
+scikit-image>=0.19
